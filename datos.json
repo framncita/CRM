@@ -1,0 +1,92 @@
+{
+    "postulantes": [
+        {
+            "nombre": "Francisca",
+            "correo": "francisca@gmail.com",
+            "carrera": "Ingeniería",
+            "fecha": "11/28/2025, 6:24:29 PM"
+        },
+        {
+            "nombre": "nicolas",
+            "correo": "nicolas@gmail.com",
+            "carrera": "Diseño",
+            "fecha": "11/28/2025, 6:25:13 PM"
+        },
+        {
+            "nombre": "",
+            "correo": "",
+            "carrera": "Ingeniería",
+            "fecha": "11/28/2025, 6:35:28 PM"
+        },
+        {
+            "nombre": "",
+            "correo": "",
+            "carrera": "Ingeniería",
+            "fecha": "11/28/2025, 6:45:29 PM"
+        },
+        {
+            "nombre": "Francisca",
+            "correo": "ni.garridol@duocuc.cl",
+            "carrera": "Diseño",
+            "fecha": "11/28/2025, 6:52:35 PM"
+        },
+        {
+            "nombre": "Marih Castro",
+            "correo": "marii.castroo@gmail.com",
+            "carrera": "Administración",
+            "fecha": "11/28/2025, 6:57:04 PM"
+        },
+        {
+            "nombre": "Marih Castro",
+            "correo": "marii.castroo@gmail.com",
+            "carrera": "Administración",
+            "fecha": "11/28/2025, 6:57:47 PM"
+        },
+        {
+            "nombre": "Emiliana Díaz",
+            "correo": "emi.diaz10@gmail.com",
+            "carrera": "Administración",
+            "fecha": "11/28/2025, 6:58:51 PM"
+        },
+        {
+            "nombre": "Amanda Miguel",
+            "correo": "amandii@hotmail.com",
+            "carrera": "Musica",
+            "fecha": "11/28/2025, 7:16:29 PM"
+        },
+        {
+            "nombre": "Julio Iglesias",
+            "correo": "julioperdedor@gmail.com",
+            "carrera": "Diseño",
+            "fecha": "11/28/2025, 7:21:03 PM"
+        }
+    ],
+    "automatizaciones": [
+        {
+            "tipo": "correo",
+            "destino": null,
+            "asunto": "Información sobre tu postulación",
+            "mensaje": "Gracias por postular. Nos contactaremos pronto.",
+            "fecha": "11/28/2025, 6:24:51 PM"
+        },
+        {
+            "tipo": "red_social",
+            "plataforma": "Instagram / Facebook / Twitter",
+            "mensaje": "holaaaaa, matriculate ya",
+            "fecha": "11/28/2025, 6:53:02 PM"
+        },
+        {
+            "tipo": "correo",
+            "destino": "francisca@gmail.com",
+            "asunto": "Información sobre tu postulación",
+            "mensaje": "Gracias por postular. Nos contactaremos pronto.",
+            "fecha": "11/28/2025, 7:23:19 PM"
+        },
+        {
+            "tipo": "red_social",
+            "plataforma": "Instagram / Facebook / Twitter",
+            "mensaje": "holagente",
+            "fecha": "11/28/2025, 7:24:49 PM"
+        }
+    ]
+}

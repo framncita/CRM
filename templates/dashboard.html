@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="/static/css/diseño.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<title>Dashboard</title>
+</head>
+
+<body onload="cargarDashboard()">
+<header><h1>Dashboard de Campañas</h1></header>
+
+<div class="acciones">
+    <button class="boton" onclick="enviarCorreoSimulado()">Enviar Correo Masivo</button>
+    <button class="boton" onclick="enviarWhatsappSimulado()">Enviar WhatsApp Masivo</button>
+    <button class="boton" onclick="publicarRedSocialSimulado()">Publicar en Redes Sociales</button>
+</div>
+
+<div class="contenedor">
+    <h3>Total de Postulaciones: <span id="totalPostulaciones"></span></h3>
+    <h3>Total de Automatizaciones: <span id="totalAutomatizaciones"></span></h3>
+
+    <canvas id="graficoCarreras" height="200"></canvas>
+</div>
+
+<script src="/static/js/script.js"></script>
+</body>
+</html>

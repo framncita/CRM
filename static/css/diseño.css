@@ -1,0 +1,71 @@
+body {
+  background: linear-gradient(to bottom, #CE93D8, #E3BEE5);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* ————— HEADER ————— */
+header {
+  background: #CE93D8;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 45px;
+  font-weight: bold;
+}
+
+/* ————— CUADRO BLANCO ————— */
+.contenedor {
+  width: 90%;
+  max-width: 700px;
+  margin: 40px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1);
+
+  /* ESTA LÍNEA HACE QUE NADA SE SALGA */
+  box-sizing: border-box;
+}
+
+/* ————— LABELS ————— */
+label {
+  display: block;
+  font-size: 18px;
+  color: #4c215b;
+  margin-bottom: 8px;
+  margin-top: 20px;
+}
+
+/* ————— INPUTS ————— */
+.form-control {
+  width: 100%;
+  padding: 15px;
+  border-radius: 12px;
+  border: none;
+  background: #E1BEE7;
+  font-size: 16px;
+
+  /* Para que no se salgan del cuadro */
+  box-sizing: border-box;
+}
+
+/* ————— BOTÓN ————— */
+.boton {
+  background: #CE93D8;
+  color: white;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  width: 100%;
+  margin-top: 25px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.boton:hover {
+  background: #ba7ecb;
+}
+

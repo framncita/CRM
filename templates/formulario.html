@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/static/css/diseño.css" />
+    <title>Formulario Inteligente</title>
+  </head>
+  <body>
+    <header><h1>Postulación</h1></header>
+    <div class="contenedor">
+      <form id="formPostulacion">
+        <label>Nombre</label>
+        <input id="nombre" class="form-control" />
+
+        <label>Correo</label>
+        <input id="correo" class="form-control" type="email" />
+
+        <label>Carrera</label>
+        <select id="carrera" class="form-control">
+          <option>Ingeniería</option>
+          <option>Diseño</option>
+          <option>Administración</option>
+          <option>Gastronomia</option>
+          <option>Ingenieria Civil industrial</option>
+          <option>Informatica</option>
+          <option>Contabilidad</option>
+          <option>Música</option>
+          <option>Filosofía</option>
+        </select>
+
+        <button type="button" class="boton" onclick="guardarPostulante()">
+          Enviar
+        </button>
+      </form>
+
+      <button
+        type="button"
+        id="btnLimpiar"
+        class="boton"
+        style="background: #e3bee5; color: #4a235a; margin-top: 10px"
+      >
+        Limpiar formulario
+      </button>
+    </div>
+    <script src="/static/js/script.js"></script>
+  </body>
+</html>
